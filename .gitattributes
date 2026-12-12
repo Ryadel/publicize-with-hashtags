@@ -1,0 +1,11 @@
+# Text files are stored with LF and checked out with LF everywhere: WordPress coding standards expect LF, and the
+# release is built on a Linux runner.
+* text=auto eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
